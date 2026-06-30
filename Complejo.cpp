@@ -14,3 +14,23 @@ Complejo::Complejo(double r, double i) {
     real = r;
     imaginario = i;
 }
+
+// Getter de real
+double Complejo::getReal() const {
+    return real;
+}
+
+// Setter de real
+void Complejo::setReal(double r) {
+    real = r;
+}
+
+// Getter de imaginario
+double Complejo::getImaginario() const {
+    return imaginario;
+}
+
+// Setter de imaginario
+void Complejo::setImaginario(double i) {
+    imaginario = i;
+}
