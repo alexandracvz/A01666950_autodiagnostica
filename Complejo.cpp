@@ -65,3 +65,22 @@ Complejo Complejo::multiplicacion(Complejo &c) {
 
     return Complejo(nuevoReal, nuevoImaginario);
 }
+
+// Multiplicación por escalar
+Complejo Complejo::multiEscalar(double x) {
+    return Complejo(real * x,
+                    imaginario * x);
+}
+
+// Imprimir
+void Complejo::imprime() {
+
+    cout << "(" << real;
+
+    if(imaginario >= 0)
+        cout << " + " << imaginario << "i)";
+    else
+        cout << " - " << -imaginario << "i)";
+
+    cout << endl;
+}
