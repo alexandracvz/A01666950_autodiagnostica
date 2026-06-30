@@ -45,3 +45,23 @@ void Complejo::agregar(Complejo &c) {
 Complejo Complejo::conjugado() {
     return Complejo(real, -imaginario);
 }
+
+// Suma dos complejos
+Complejo Complejo::suma(Complejo &c) {
+    return Complejo(real + c.getReal(),
+                    imaginario + c.getImaginario());
+}
+
+// Multiplicación de complejos
+Complejo Complejo::multiplicacion(Complejo &c) {
+
+    double nuevoReal =
+        real * c.getReal() -
+        imaginario * c.getImaginario();
+
+    double nuevoImaginario =
+        real * c.getImaginario() +
+        imaginario * c.getReal();
+
+    return Complejo(nuevoReal, nuevoImaginario);
+}
