@@ -34,3 +34,14 @@ double Complejo::getImaginario() const {
 void Complejo::setImaginario(double i) {
     imaginario = i;
 }
+
+// Agregar otro complejo a este
+void Complejo::agregar(Complejo &c) {
+    real += c.getReal();
+    imaginario += c.getImaginario();
+}
+
+// Regresa el conjugado
+Complejo Complejo::conjugado() {
+    return Complejo(real, -imaginario);
+}
